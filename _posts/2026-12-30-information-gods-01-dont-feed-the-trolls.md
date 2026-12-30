@@ -15,13 +15,35 @@ excerpt: "How do three hostile comments change what the next person writes?"
 
 *Information Gods · 1 of 8*
 
-“Don’t feed the trolls” is advice about what to do when someone picks a fight online. If they’re looking for a reaction, an angry reply gives them a reason to keep going.
+**Hostile comments can bias people who are just watching a conversation. When they join in, they’re more likely to be hostile, too.**
 
-But there’s someone else reading your reply.
+That’s the part of “don’t feed the trolls” we tend to miss. Even if the troll never comes back, the audience can keep the fight going.
 
-**What does it teach the next person to do?**
+## Same question. Two conversations.
 
-## The first three comments
+A neighbor asks, **“Where did they move the bus stop?”**
+
+<figure style="margin:1.1em 0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:1em">
+<div style="padding:1em;border-left:4px solid #74cfbd;background:rgba(128,128,128,.12);border-radius:6px">
+<strong>Thread A</strong>
+<p style="margin:.6em 0">It moved to Oak Street. The sign went up yesterday.</p>
+<div style="margin-left:1em;padding-left:.8em;border-left:2px solid currentColor"><small>Next reply</small><br>It’s right outside the library.</div>
+</div>
+<div style="padding:1em;border-left:4px solid #ff956f;background:rgba(128,128,128,.12);border-radius:6px">
+<strong>Thread B</strong>
+<p style="margin:.6em 0">It moved to Oak Street. Can’t you read a sign?</p>
+<div style="margin-left:1em;padding-left:.8em;border-left:2px solid currentColor"><small>Next reply</small><br>Apparently reading is too much to ask.</div>
+</div>
+</div>
+<figcaption style="font-size:.85em;margin-top:.5em">Illustrative replies to the same neighborhood post.</figcaption>
+</figure>
+
+Both first replies give the right street. The second also gives everyone watching an invitation to pile on.
+
+Notice what the next person copies. In one thread, someone adds a landmark. In the other, someone adds an insult.
+
+## How much difference can three comments make?
 
 In a [Stanford and Cornell experiment](https://hci.stanford.edu/publications/2017/trolls/troll-cscw2017.pdf#page=5), 667 people took a quiz, read the same political article and joined an online discussion.
 
@@ -40,13 +62,9 @@ The researchers varied two things. Some people got a frustratingly hard quiz. Ot
 <figcaption style="font-size:0.85em;line-height:1.45">Each full track represents 100% of comments in one condition. Source: Cheng et al., Table 1.</figcaption>
 </figure>
 
-Look at the easy quiz group. With a civil opening, 35% of the comments people wrote were classified as trolling. With a hostile opening, that rose to 47%. The harder quiz group showed an even larger jump.
+After the easy quiz, a hostile opening raised the share of comments classified as trolling from **35% to 47%**. After the hard quiz, it rose from **49% to 68%**.
 
-Those percentages describe **comments**. They tell us nothing about how many participants went into the experiment intending to pick a fight.
-
-That distinction changes how I read a nasty thread. How many people took their cue from the room?
-
-A reply does two jobs. It answers the person who came before you. It also becomes part of the room the next person walks into.
+That’s how the tone of a thread can sustain itself. What you read influences how you reply. Your reply then becomes the example the next reader sees.
 
 ## What if the troll is wrong?
 

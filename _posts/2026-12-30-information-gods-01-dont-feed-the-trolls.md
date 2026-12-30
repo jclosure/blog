@@ -5,6 +5,11 @@ series: "Information Gods"
 part: 1
 date: 2026-12-30 01:00:00 -0600
 permalink: /information-gods/dont-feed-the-trolls/
+image:
+  path: /assets/images/information-gods/dont-feed-the-trolls.svg
+  alt: "A troll’s eyes and grin emerge between the speech bubbles of two people arguing."
+  width: 1200
+  height: 630
 excerpt: "How do three hostile comments change what the next person writes?"
 ---
 

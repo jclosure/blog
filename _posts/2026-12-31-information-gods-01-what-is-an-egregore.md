@@ -21,7 +21,15 @@ excerpt: "When does a record of what we do together begin telling us what to do 
 #ig-dish .ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #ig-dish button{cursor:pointer;border:1px solid #39616b;color:#c2f7ec;background:#102b38;border-radius:9px;min-block-size:46px;font:600 clamp(14px,3.8vw,16px)/1.22 system-ui,sans-serif;padding:8px 4px;min-width:0}
 #ig-dish button:hover{border-color:#a1fff0}
-#ig-dish button:focus-visible{outline:3px solid #ffd7ac;outline-offset:2px}
+#ig-dish :is(button,input):focus-visible{outline:3px solid #ffd7ac;outline-offset:2px}
+#ig-dish [hidden]{display:none}
+#ig-dish .ig-jump{display:grid;grid-template-columns:minmax(0,1fr) minmax(4.5rem,24%);align-items:center;gap:4px 14px;margin:4px 0 14px}
+#ig-dish .ig-jump label{color:#e7edde;font:600 16px/1.3 system-ui,sans-serif}
+#ig-dish input{width:100%;box-sizing:border-box;min-width:0;margin:0;height:44px}
+#ig-dish input[type=range]{cursor:pointer;accent-color:#88edd9;padding:0}
+#ig-dish [data-exact]{border:1px solid #548191;border-radius:9px;background:#0d2431;color:#ffbf93;font:600 18px monospace;text-align:center;padding:4px}
+#ig-dish [data-exact][aria-invalid=true]{border-color:#ffac79}
+#ig-dish [data-reach]{grid-column:1/-1;color:#97eddb;font-variant-numeric:tabular-nums}
 #ig-dish button[data-play]{background:#88edd9;color:#0b1b27}
 #ig-dish button[data-cut]{color:#ffb389}
 #ig-dish button:disabled{opacity:.55;cursor:default}
@@ -120,24 +128,35 @@ Let’s isolate one property. How little machinery does it take for a pattern to
 <div data-plot><img src="/assets/images/information-gods/culture-dish.svg" width="600" height="594" style="display:block;width:100%;height:auto" alt="With jumps of five, the pulse traces a star and visits all 24 people."></div>
 <figcaption data-caption>In 24 jumps of five, the signal reaches everyone and returns to its starting point.</figcaption>
 <div data-controls hidden>
+<div class="ig-jump">
+<label for="ig-range">Jump size</label>
+<label for="ig-exact">Exact</label>
+<input type="range" data-range id="ig-range" min="1" max="23" step="1" value="5" aria-describedby="ig-reach">
+<input type="text" data-exact id="ig-exact" inputmode="numeric" autocomplete="off" value="5" aria-label="Exact jump size, any positive whole number" aria-describedby="ig-reach">
+<div id="ig-reach" data-reach role="status"></div>
+</div>
 <div class="ig-grid">
 <button type="button" data-play>Run</button>
 <button type="button" data-step>One step</button>
 <button type="button" data-replace>Replace crowd</button>
 <button type="button" data-cut>Withhold reply</button>
-<button type="button" data-jump>Jump 6 instead</button>
+<button type="button" data-jump>Try 6</button>
 <button type="button" data-reset>Reset</button>
 </div>
-<div class="ig-note">● Original &nbsp; ◆ Newcomer &nbsp; <span style="color:#ffac79">● Signal</span><br>“Replace crowd” starts a fresh round with jumps of five.</div>
+<div class="ig-note">● Original &nbsp; ◆ Newcomer &nbsp; <span style="color:#ffac79">● Signal</span><br>Drag from 1 to 23 or type any positive whole number. Each change previews a fresh route.</div>
 </div>
 </figure>
-<script defer src="/assets/js/egregore-dish.js"></script>
+<script defer src="/assets/js/egregore-dish.js?v=2"></script>
 
-**Replace the crowd.** Each person leaves immediately after passing the signal. A newcomer takes the empty place and follows the same rule. After 24 passes, every original participant is gone. The signal arrives back at the starting place, in somebody else’s hands.
+**Replace the crowd.** Set the jump to five and press *Replace crowd*. Each person leaves immediately after passing the signal. A newcomer takes the empty place and follows the same rule. After 24 passes, every original participant is gone. The signal arrives back at the starting place, in somebody else’s hands.
 
 **Withhold a reply.** Let one person receive the signal and keep it to themselves. The entire pattern stops.
 
 **Jump six instead.** Now the signal visits only four people. Four jumps of six take it exactly once around the circle. Jumps of five take five trips around the circle before they land back on the starting point. By then they’ve visited everyone.
+
+**Try nine.** Nine doesn’t divide evenly into 24. So why does the signal miss two thirds of the crowd? Start at the top of the dial. The first three jumps land on 9, 18, then 3. Both 9 and 24 are multiples of three, so adding 9 and subtracting 24 to wrap around the dial always leaves you on a multiple of three. Only eight places qualify.
+
+The rule works for any jump. Divide 24 by the largest whole number that divides both 24 and the jump evenly. That gives you the number of people on the route, including the first.
 
 In this little world, who hears from whom determines whether the signal reaches everyone or stays inside a clique. The message itself never changed.
 
@@ -157,7 +176,13 @@ Ours.
 
 And consider how little it took to get those hands moving.
 
-A flame and three digits.
+<figure style="margin:1.5em auto"><img loading="lazy" decoding="async" width="1672" height="941" style="display:block;width:100%;height:auto;border-radius:12px" src="/assets/images/information-gods/flame-364.webp" alt="Two hands reach toward a flame and the number 364. The face from the opening emerges in the dark space between them."></figure>
+
+**A flame and three digits.**
+
+There’s no ceiling in that picture. If the flame brought one to mind, you supplied it from memory.
+
+How can the same mark call up a different story in each of us and still get us to act together?
 
 ---
 
